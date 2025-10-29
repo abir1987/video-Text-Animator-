@@ -1,0 +1,5 @@
+{
+  "name": "Video Text Animation App",
+  "description": "An application to upload a video and overlay animated text lines with custom fonts, animations, and styling options. Users can preview and export the final video with all animations applied.",
+  "requestFramePermissions": []
+}
